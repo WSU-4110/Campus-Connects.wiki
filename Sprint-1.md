@@ -18,14 +18,14 @@ Allow users to bookmark and save specific locations.
 ## Tasks
 ### Brooke & Ifrat:
 Login/Signup Pages:
-UI for the registration and login pages -> FR1: User Authentication
-Firebase integration for user account creation and authentication -> FR2: Firebase Setup
+* UI for the registration and login pages -> FR1: User Authentication
+* Firebase integration for user account creation and authentication -> FR2: Firebase Setup
 ### James & Hiba:
 ## Map Screen:
-UI for the initial map screen -> FR3: Campus Map
-Integration with Google Maps API -> FR4: Google Maps Integration
-Bookmark functionality -> FR5: Save/Bookmark Places
-Resources
-Shared YouTube Playlist for resources and tutorials: [YouTube Playlist](https://www.youtube.com/playlist?list=PLQRaeglx46SFMq6yc6Lww5dCjYMtyLB2X&jct=Ub08LyruzwXISH08cgddTQ)
-Firebase documentation: Firebase Docs
-Google Maps API documentation: [React Native Maps](https://docs.expo.dev/versions/latest/sdk/map-view/)
+* UI for the initial map screen -> FR3: Campus Map
+* Integration with Google Maps API -> FR4: Google Maps Integration
+* Bookmark functionality -> FR5: Save/Bookmark Places
+### Resources
+* Shared YouTube Playlist for resources and tutorials: [YouTube Playlist](https://www.youtube.com/playlist?list=PLQRaeglx46SFMq6yc6Lww5dCjYMtyLB2X&jct=Ub08LyruzwXISH08cgddTQ)
+* Firebase documentation: Firebase Docs
+* Google Maps API documentation: [React Native Maps](https://docs.expo.dev/versions/latest/sdk/map-view/)
