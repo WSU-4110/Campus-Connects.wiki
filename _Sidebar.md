@@ -1,5 +1,5 @@
 # Home Page
-[Home](Home)
+- [Home](Home)
 ## Sprint Plans
 - [Sprint 1](Sprint-1)
 - [Sprint 2](Sprint-2)
