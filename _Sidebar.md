@@ -12,7 +12,7 @@
 
 ## Scrum Meetings
 - [Scrum Meeting 1 on 9/29/2024](Scrum-Meeting-1)
-- [Scrum Meeting 2 on 10/xx/2024](Scrum-Meeting-2)
+- [Scrum Meeting 2 on 10/02/2024](Scrum-Meeting-2)
 - [Scrum Meeting 3 on 10/xx/2024](Scrum-Meeting-3)
 - [Scrum Meeting 4 on 10/xx/2024](Scrum-Meeting-4)
 - [Scrum Meeting 5 on 10/xx/2024](Scrum-Meeting-5)
