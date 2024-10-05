@@ -1,6 +1,6 @@
 ## Meeting Details
 What we did in the previous week:
-* Ifrat: User Login - FR3 - Done
+* Ifrat: User Login - FR3 - In progress
 * Brooke: 
 * Hiba: 
 * James:
