@@ -6,5 +6,5 @@ What we did in the previous week:
 * James:
 ## What will we accomplish next week:
 Team will work together to finish the remaining tasks in the first sprint
-Is there anything blocking our progress?
+## Is there anything blocking our progress?
 Outside of classes, there is nothing blocking our progress.
