@@ -1,22 +1,28 @@
-## Sprint 2: Meeting Details (Meeting held on 9/21/2024)
-All members of Campus Connects met on Zoom on 9/21/2024 to discuss the tasks for Sprint 1. The focus of Sprint 1 is on setting up the development environment and implementing the core features: user authentication (login/signup) and the initial map screen for campus navigation.
+#Sprint 2: Meeting Details (Meeting held on 9/21/2024)
+All members of the Campus Connects team met on Zoom on 9/21/2024 to discuss the tasks for Sprint 2. The focus of Sprint 2 was on enhancing the map's interactivity, integrating events from Wayne State University's Get Involved website, and allowing users to create personal events, which they could choose to publish or keep private.
 
-User Stories
-"As a student, I want to be able to register for an account to access all the features of Campus Connects." Create a registration page UI where users can sign up. Allow users to submit their registration information to create an account. Connect the app to Firebase for authentication and store user credentials.
-"As a registered user, I want to log into my account to access my saved places and events." Create a login page UI for users to enter their credentials. Redirect users to their home screen after a successful login. Display a home screen where users can view their saved data. Implement sign-out functionality to log users out of their account.
-"As a user, I want to view a map of the Wayne State campus with the ability to save places." Implement the initial map screen using Google Maps API. Display key campus buildings and resources. Allow users to bookmark and save specific locations.
-Tasks
-Brooke & Ifrat:
-Login/Signup Pages:
+## Key Features:
 
-UI for the registration and login pages -> FR1: User Authentication
-Firebase integration for user account creation and authentication -> FR2: Firebase Setup
+### Map Interactivity: Worked on making the map more engaging by allowing users to interact with campus locations and resources more seamlessly.
+Event Integration: Added events from the WSU Get Involved website to display on the map, helping users stay updated on campus activities.
+Personal Events: Enabled users to create their own events, with the option to either publish them publicly or keep them private for personal tracking.
+User Profiles: Hiba worked on implementing user profile features, such as adding names, dates of birth, and other personal details.
+Tasks:
+
+## Brooke & Ifrat:
+
+Event Integration:
+UI for adding and displaying campus and personal events -> FR6: Event Management
+Connection to WSU Get Involved for public events -> FR7: External Event Integration
+Functionality for creating, saving, and publishing personal events -> FR8: Personal Event Creation
 James & Hiba:
-Map Screen:
-UI for the initial map screen -> FR3: Campus Map
-Integration with Google Maps API -> FR4: Google Maps Integration
-Bookmark functionality -> FR5: Save/Bookmark Places
-Resources
-Shared YouTube Playlist for resources and tutorials: [YouTube Playlist](https://www.youtube.com/playlist?list=PLQRaeglx46SFMq6yc6Lww5dCjYMtyLB2X&jct=Ub08LyruzwXISH08cgddTQ)
-Firebase documentation: Firebase Docs
+
+### Map Screen:
+Further enhancement of map UI to improve interactivity -> FR9: Enhanced Map Features
+Added functionality for event markers on the map -> FR10: Event Display on Map
+Improved profile management with more personal details -> FR11: User Profile Enhancements
+Resources:
+
 Google Maps API documentation: [React Native Maps](https://docs.expo.dev/versions/latest/sdk/map-view/)
+Firebase documentation: Firebase Docs
+Shared YouTube Playlist for resources and tutorials: [YouTube Playlist](https://www.youtube.com/playlist?list=PLQRaeglx46SFMq6yc6Lww5dCjYMtyLB2X&jct=Ub08LyruzwXISH08cgddTQ)
