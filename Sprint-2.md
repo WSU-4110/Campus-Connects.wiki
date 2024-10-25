@@ -3,10 +3,10 @@ All members of the Campus Connects team met on Zoom on 9/21/2024 to discuss the 
 
 ##  Key Features:
 
-### Map Interactivity: Worked on making the map more engaging by allowing users to interact with campus locations and resources more seamlessly.
-### Event Integration: Added events from the WSU Get Involved website to display on the map, helping users stay updated on campus activities.
-### Personal Events: Enabled users to create their own events, with the option to either publish them publicly or keep them private for personal tracking.
-### User Profiles: Hiba worked on implementing user profile features, such as adding names, dates of birth, and other personal details.
+*  Map Interactivity: Worked on making the map more engaging by allowing users to interact with campus locations and resources more seamlessly.
+* Event Integration: Added events from the WSU Get Involved website to display on the map, helping users stay updated on campus activities.
+* Personal Events: Enabled users to create their own events, with the option to either publish them publicly or keep them private for personal tracking.
+*  User Profiles: Hiba worked on implementing user profile features, such as adding names, dates of birth, and other personal details.
 Tasks:
 
 ## Brooke & Ifrat:
