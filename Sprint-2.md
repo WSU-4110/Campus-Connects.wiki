@@ -21,8 +21,8 @@ Tasks:
 * Further enhancement of map UI to improve interactivity -> FR9: Enhanced Map Features
 * Added functionality for event markers on the map -> FR10: Event Display on Map
 * Improved profile management with more personal details -> FR11: User Profile Enhancements
-Resources:
 
-Google Maps API documentation: [React Native Maps](https://docs.expo.dev/versions/latest/sdk/map-view/)
-Firebase documentation: Firebase Docs
-Shared YouTube Playlist for resources and tutorials: [YouTube Playlist](https://www.youtube.com/playlist?list=PLQRaeglx46SFMq6yc6Lww5dCjYMtyLB2X&jct=Ub08LyruzwXISH08cgddTQ)
+### Resources:
+* Google Maps API documentation: [React Native Maps](https://docs.expo.dev/versions/latest/sdk/map-view/)
+* Firebase documentation: Firebase Docs
+* Shared YouTube Playlist for resources and tutorials: [YouTube Playlist](https://www.youtube.com/playlist?* list=PLQRaeglx46SFMq6yc6Lww5dCjYMtyLB2X&jct=Ub08LyruzwXISH08cgddTQ)
