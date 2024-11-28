@@ -1,15 +1,15 @@
 # Sprint 3: Meeting Details (Meeting held on 11/02/2024)
 All members of the Campus Connects team met on Zoom on 10/12/2024 to discuss the tasks for Sprint 3. The focus of Sprint 3 was on bookmarking events, enhancing user profiles, and improving map functionality by adding features like showing the student's current location and providing directions to specific places.
 
-##Key Features:
+## Key Features:
 
 * Bookmarking Events: Users can now bookmark events for easy access later. These bookmarked events are saved under the profile section for seamless organization.
 * Enhanced Profiles: Users can now add pictures to their profiles, providing a more personalized experience.
 * Bookmarked events are displayed within the user's profile, making it easier to keep track of saved events.
 * Improved Map Functionality: The map now displays the user's current location, helping them navigate campus more effectively.
 * A search function allows users to find a specific location, and the app provides directions to that location directly on the map.
-##Tasks:
-###Brooke & Ifrat:
+## Tasks:
+### Brooke & Ifrat:
 *Worked on enabling users to bookmark events.
 *Improved the user interface for adding and displaying bookmarked events in the profile section.
 ##Features:
