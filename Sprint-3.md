@@ -1,5 +1,5 @@
 # Sprint 3: Meeting Details (Meeting held on 11/02/2024)
-All members of the Campus Connects team met on Zoom on 10/12/2024 to discuss the tasks for Sprint 3. The focus of Sprint 3 was on bookmarking events, enhancing user profiles, and improving map functionality by adding features like showing the student's current location and providing directions to specific places.
+All members of the Campus Connects team met on Zoom on 11/01/2024 to discuss the tasks for Sprint 3. The focus of Sprint 3 was on bookmarking events, enhancing user profiles, and improving map functionality by adding features like showing the student's current location and providing directions to specific places.
 
 ## Key Features:
 
@@ -12,19 +12,19 @@ All members of the Campus Connects team met on Zoom on 10/12/2024 to discuss the
 ### Brooke & Ifrat:
 * Worked on enabling users to bookmark events.
 * Improved the user interface for adding and displaying bookmarked events in the profile section.
-## Features:
-* UI and functionality for event bookmarking -> FR12: Bookmarking Events
-* Integration of bookmarked events into user profiles -> FR13: Profile Bookmark Integration
+### Features:
+* UI and functionality for event bookmarking -> FR10: Bookmarking Events
+* Integration of bookmarked events into user profiles -> FR17: Profile Bookmark Integration
 ### Hiba:
 * Worked on enhancing the profile section by allowing users to: Add profile pictures.
 * Display bookmarked events directly under their profile for better accessibility.
-## Features:
+### Features:
 * Profile customization -> FR14: Profile Picture Upload
-* Bookmark display under user profiles -> FR15: Profile Bookmark Display
+* Bookmark display under user profiles -> FR17: Profile Bookmark Display
 ### James:
 * Added functionality to show the student's current location on the map.
 * Implemented a search feature to find specific campus locations and show directions to the selected place.
-## Features:
+### Features:
 Display of current location -> FR16: Current Location
 Search and directions functionality -> FR17: Navigation and Directions
 ## Resources:
