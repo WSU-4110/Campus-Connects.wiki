@@ -10,24 +10,24 @@ All members of the Campus Connects team met on Zoom on 10/12/2024 to discuss the
 * A search function allows users to find a specific location, and the app provides directions to that location directly on the map.
 ## Tasks:
 ### Brooke & Ifrat:
-*Worked on enabling users to bookmark events.
-*Improved the user interface for adding and displaying bookmarked events in the profile section.
-##Features:
-*UI and functionality for event bookmarking -> FR12: Bookmarking Events
-*Integration of bookmarked events into user profiles -> FR13: Profile Bookmark Integration
-###Hiba:
-*Worked on enhancing the profile section by allowing users to: Add profile pictures.
+* Worked on enabling users to bookmark events.
+* Improved the user interface for adding and displaying bookmarked events in the profile section.
+## Features:
+* UI and functionality for event bookmarking -> FR12: Bookmarking Events
+* Integration of bookmarked events into user profiles -> FR13: Profile Bookmark Integration
+### Hiba:
+* Worked on enhancing the profile section by allowing users to: Add profile pictures.
 * Display bookmarked events directly under their profile for better accessibility.
-##Features:
-*Profile customization -> FR14: Profile Picture Upload
-*Bookmark display under user profiles -> FR15: Profile Bookmark Display
-###James:
-*Added functionality to show the student's current location on the map.
-*Implemented a search feature to find specific campus locations and show directions to the selected place.
-##Features:
+## Features:
+* Profile customization -> FR14: Profile Picture Upload
+* Bookmark display under user profiles -> FR15: Profile Bookmark Display
+### James:
+* Added functionality to show the student's current location on the map.
+* Implemented a search feature to find specific campus locations and show directions to the selected place.
+## Features:
 Display of current location -> FR16: Current Location
 Search and directions functionality -> FR17: Navigation and Directions
-##Resources:
+## Resources:
 Google Maps API documentation: [React Native Maps](https://github.com/react-native-maps/react-native-maps)
 Firebase documentation: Firebase Docs
 Shared YouTube Playlist for resources and tutorials: [YouTube Playlist](https://www.youtube.com/playlist?list=PLQRaeglx46SFMq6yc6Lww5dCjYMtyLB2X&jct=Ub08LyruzwXISH08cgddTQ)
