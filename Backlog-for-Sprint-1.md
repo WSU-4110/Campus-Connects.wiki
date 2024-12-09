@@ -14,10 +14,10 @@ Interactive Map
 
 * Complete Profile Setup
 
-Finalize profile creation and editing features.
-Allow users to customize their profiles with photos and other personal details.
-Email Verification
+* Finalize profile creation and editing features.
+* Allow users to customize their profiles with photos and other personal details.
+* Email Verification
 
-Implement email verification for new user registrations.
-Ensure users are redirected to the app only after verifying their email addresses.
-Integrate Firebase Auth to persist email authentication status.
+* Implement email verification for new user registrations.
+* Ensure users are redirected to the app only after verifying their email addresses.
+* Integrate Firebase Auth to persist email authentication status.
