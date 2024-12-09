@@ -1,5 +1,5 @@
 ## Meeting Details
-What we did in the previous week:
+## What we did in the previous week:
 * Ifrat: User Login - FR3 - Done
 * Brooke:  User  Registration - Done
 * Hiba: profile setup - FR5
