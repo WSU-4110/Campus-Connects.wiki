@@ -5,7 +5,7 @@
 * Brooke: Enhanced UI design for the register page.
 * Hiba: Implemented basic event filtering functionality.
 * James: Fixed map rendering issue on the home page.
-# What will we accomplish next week:
+## What will we accomplish next week:
 * Team will work on event fetching, map interactivity, and profile setup.
 
 ## Is there anything blocking our progress?
