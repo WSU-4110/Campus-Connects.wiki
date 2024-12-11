@@ -9,7 +9,10 @@
 - [Backlog for Sprint 1](Backlog-for-Sprint-1)
 - [Backlog for Sprint 2](Backlog-for-Sprint-2)
 - [Backlog for Sprint 3](Backlog-for-Sprint-3)
-
+## Sprint Retrospect
+- [Sprint 1](Sprint-1)
+- [Sprint 2](Sprint-2)
+- [Sprint 3](Sprint-3)
 ## Scrum Meetings
 - [Scrum Meeting 1 on 9/10/2024](Scrum-Meeting-1)
 - [Scrum Meeting 2 on 9/18/2024](Scrum-Meeting-2)
