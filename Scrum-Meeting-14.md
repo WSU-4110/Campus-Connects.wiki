@@ -12,7 +12,8 @@ What will we accomplish next week:
 * headcount
 * rsvp
 * map bug fix
+* Entire app Ui change
 
 Is there anything blocking our progress?
+* Lack of time
 
-Nothing significant blocking progress.
