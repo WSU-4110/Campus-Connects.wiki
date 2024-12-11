@@ -25,5 +25,3 @@
 - [Scrum Meeting 12 on 11/19/2024](Scrum-Meeting-12)
 - [Scrum Meeting 13 on 11/29/2024](Scrum-Meeting-13)
 - [Scrum Meeting 14 on 12/01/2024](Scrum-Meeting-14)
-- [Scrum Meeting 15 on 11/03/2024](Scrum-Meeting-15)
-- [Scrum Meeting 16 on 11/04/2024](Scrum-Meeting-16)
