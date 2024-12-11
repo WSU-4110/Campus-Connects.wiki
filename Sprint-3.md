@@ -1,4 +1,4 @@
-# Sprint 3: Meeting Details (Meeting held on 11/02/2024)
+# Sprint 3: Meeting Details
 All members of the Campus Connects team met on Zoom on 11/01/2024 to discuss the tasks for Sprint 3. The focus of Sprint 3 was on bookmarking events, enhancing user profiles, and improving map functionality by adding features like showing the student's current location and providing directions to specific places.
 
 ## Key Features:
