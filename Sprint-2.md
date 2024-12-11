@@ -1,4 +1,4 @@
-# Sprint 2: Meeting Details (Meeting held on 10/05/2024)
+# Sprint 2: Meeting Details (Meeting held on 10/24/2024)
 All members of the Campus Connects team met on Zoom on 10/05/2024to discuss the tasks for Sprint 2. The focus of Sprint 2 was on enhancing the map's interactivity, integrating events from Wayne State University's Get Involved website, and allowing users to create personal events, which they could choose to publish or keep private.
 
 ##  Key Features:
