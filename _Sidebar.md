@@ -24,7 +24,7 @@ Overloading the sprint with more tasks than can realistically be completed.
 
 * Using scrum meetings to discuss progress and identify blockers.
 * Collaborating effectively with team members to divide work.
-Sprint 2
+### Sprint 2
 ### Start
 
 * Allocating time to ensure all team members understand their tasks and dependencies.
