@@ -1,21 +1,27 @@
+## Objectives to Complete in Sprint 3
+* RSVP Feature
 
-# Sprint 2 Backlog
-## Objectives to Complete in Sprint 2
-* Refine the WSU events integration by pulling more detailed data (e.g., event descriptions, locations, organizers).
-* Optimize API calls for faster event fetching.
-* Enhance the Interactive Map
+* Finalize and test the RSVP functionality, allowing users to sign up for events directly within the app.
+* Send confirmation notifications upon successful RSVP.
+* Implement user management for event attendance tracking.
+* UI Enhancement
 
-* Add search functionality for buildings and landmarks.
-* Enable route generation between two points on campus.
-* Highlight key points of interest, such as libraries, dining spots, and event locations.
-* UI Refinement
+* Continue refining the app UI for a more cohesive and user-friendly experience.
+* Improve the layout and navigation of key screens (e.g., event details, profile page, and map).
+* Optimize the UI for different screen sizes and devices.
+* Event Display on Map
 
-## Objectives to Continue in Sprint 2
-* Complete Profile Setup
+* Enhance the map view to display event locations more clearly.
+* Add interactive markers for events and allow users to click on markers for more details.
+* Implement filtering options for event types or categories on the map.
+* Headcount Tracking
 
-* Implement profile preferences, such as bookmarked places
-* Enable profile picture uploads and editing functionality.
-* Email Verification Enhancements
-* Improve user feedback for the email verification process (e.g., clear success/failure messages).
-Debug and test the persistence of authentication across sessions.
+* Implement a feature to track the number of RSVPs for each event.
+* Display real-time headcount data on the event detail page.
+* Map Location
 
+* Improve location-based services for users to easily find their way to events, buildings, or landmarks on campus.
+* Optimize route generation to enhance the accuracy of directions between different points on the map.
+## Objectives to Continue in Sprint 3
+* fix persistance bug 
+* New app UI
